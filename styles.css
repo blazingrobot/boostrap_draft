@@ -1,0 +1,529 @@
+/* Custom CSS for Responsive Bootstrap Demo - Fixed Layout */
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 76px;
+    background-color: #f8f9fa;
+    line-height: 1.7;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Improve text readability and spacing */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+/* Hero Section Improvements */
+.hero-section {
+    background: linear-gradient(135deg, #6f42c1 0%, #20c997 100%);
+    color: white;
+    padding: 5rem 0;
+    margin-bottom: 3rem;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.hero-section p.lead {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+    font-weight: 300;
+}
+
+/* About Section - Fix text layout */
+#about {
+    background-color: #fff;
+}
+
+#about .lead {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #6f42c1;
+    margin-bottom: 1.5rem;
+}
+
+#about p {
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+#about .btn-primary {
+    font-size: 1.1rem;
+    padding: 0.875rem 2rem;
+    margin-top: 1rem;
+}
+
+/* Contact Section - Fix layout */
+#contact {
+    background-color: #f8f9fa;
+    padding-bottom: 4rem !important;
+    position: relative;
+    z-index: 1;
+}
+
+#contact .section-title {
+    margin-bottom: 3rem;
+}
+
+/* Contact Card Improvements */
+.contact-card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    background-color: white;
+    margin-bottom: 1.5rem;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Contact Information Cards */
+.contact-card .contact-icon {
+    font-size: 1.25rem;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.contact-card .d-flex {
+    margin-bottom: 1.5rem;
+    align-items: flex-start;
+}
+
+.contact-card .d-flex:last-child {
+    margin-bottom: 0;
+}
+
+.contact-card h5 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+}
+
+.contact-card p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+/* Map Container - Fixed height and better styling */
+.map-container {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    height: 280px; /* Reduced height */
+    margin-bottom: 2rem;
+    background-color: #f0f0f0;
+    position: relative;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+/* Contact Form Container - FIXED */
+.card.contact-card.border-0.mt-4 {
+    margin-top: 2rem !important;
+    margin-bottom: 2rem !important;
+    min-height: auto !important;
+    max-height: none !important;
+}
+
+
+/* Contact Form Improvements */
+#contactForm {
+    position: relative;
+    z-index: 1;
+}
+
+#contactForm .card-body {
+    padding: 1.5rem !important; /* Reduced from 2rem */
+}
+
+#contactForm .form-label {
+    margin-bottom: 0.4rem !important; /* Reduced from 0.5rem */
+    font-size: 0.9rem !important;
+}
+
+#contactForm .row.g-3 {
+    --bs-gutter-y: 1rem !important; /* Reduced from 1.5rem */
+}
+
+#contactForm .form-control {
+    padding: 0.6rem 0.85rem !important; /* Reduced from 0.75rem 1rem */
+    margin-bottom: 0.75rem !important; /* Reduced from 1rem */
+}
+
+#contactForm .form-control:focus {
+    border-color: #6f42c1;
+    box-shadow: 0 0 0 0.2rem rgba(111, 66, 193, 0.15);
+    outline: none;
+}
+
+#contactForm textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+    max-height: 150px;
+}
+
+#message {
+    min-height: 90px !important; /* Reduced from 120px */
+    max-height: 110px !important; /* Reduced from 150px */
+    resize: vertical;
+}
+
+
+
+/* Form Checkbox */
+.form-check {
+    margin: 1.5rem 0;
+    padding-left: 0;
+}
+
+.form-check-input {
+    margin-right: 0.75rem;
+    margin-top: 0.25rem;
+}
+
+.form-check-label {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* Button Improvements */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 0.75rem 1.5rem;
+}
+
+.btn-primary {
+    background-color: #6f42c1;
+    border-color: #6f42c1;
+    font-size: 1.1rem;
+    padding: 0.875rem 2rem;
+    margin-top: 0.5rem;
+}
+
+.btn-primary:hover {
+    background-color: #5a32a3;
+    border-color: #5a32a3;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(111, 66, 193, 0.3);
+}
+
+/* Why Choose Section - Better list layout */
+#about .list-unstyled li {
+    margin-bottom: 1.25rem;
+    padding-left: 0;
+    line-height: 1.6;
+}
+
+#about .list-unstyled li i {
+    color: #20c997;
+    font-size: 1.1rem;
+    margin-right: 1rem;
+    margin-top: 0.25rem;
+    flex-shrink: 0;
+}
+
+#about .list-unstyled li div {
+    flex: 1;
+}
+
+/* Footer Improvements - FIXED POSITIONING */
+footer {
+    background-color: #2c3e50;
+    color: rgba(255,255,255,0.8);
+    padding: 4rem 0 2rem;
+    margin-top: 0;
+    position: relative;
+    z-index: 2;
+    clear: both;
+}
+
+footer h4 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+footer h5 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+footer p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 1.5rem;
+}
+
+footer .social-icon {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+footer .social-icon:hover {
+    background-color: #20c997;
+    transform: translateY(-3px);
+}
+
+footer .list-unstyled li {
+    margin-bottom: 0.75rem;
+}
+
+footer .list-unstyled a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+footer .list-unstyled a:hover {
+    color: #20c997;
+}
+
+/* Newsletter Form */
+#newsletterEmail {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-right: none;
+}
+
+#subscribeBtn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+/* Copyright Section */
+footer hr {
+    border-color: rgba(255,255,255,0.1);
+    margin: 2rem 0;
+}
+
+footer .row:last-child {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.6);
+}
+
+/* Section Spacing Fixes */
+section {
+    padding: 4rem 0;
+}
+
+/* Make sure there's space between sections */
+#services, #about, #contact {
+    position: relative;
+}
+
+/* Add a clear spacer before footer */
+body::after {
+    content: '';
+    display: block;
+    clear: both;
+    height: 1px;
+}
+
+/* Grid System Fix for Contact Section */
+#contact .row.g-4 {
+    margin-bottom: 2rem;
+}
+
+/* Responsive Fixes */
+@media (max-width: 992px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-section p.lead {
+        font-size: 1.2rem;
+    }
+    
+    .contact-card {
+        margin-bottom: 2rem;
+    }
+    
+    .map-container {
+        height: 240px;
+    }
+    
+    /* Stack contact form properly */
+    #contact .col-lg-8 {
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 70px;
+    }
+    
+    .hero-section {
+        padding: 3.5rem 0;
+        text-align: center;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero-section p.lead {
+        font-size: 1.1rem;
+    }
+    
+    section {
+        padding: 3rem 0;
+    }
+    
+    .section-title {
+        text-align: center;
+        margin-bottom: 2.5rem;
+    }
+    
+    .section-title:after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .map-container {
+        height: 220px;
+        margin-top: 1rem;
+    }
+    
+    #about .d-flex.align-items-start {
+        flex-direction: column;
+    }
+    
+    #about .list-unstyled li i {
+        margin-bottom: 0.5rem;
+    }
+    
+    /* Contact form responsive fixes */
+    #contactForm .card-body {
+        padding: 1.5rem;
+    }
+    
+    .card.contact-card.border-0.mt-4 {
+        margin-bottom: 2rem !important;
+    }
+    
+    footer {
+        padding: 3rem 0 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 2.5rem 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-section p.lead {
+        font-size: 1rem;
+    }
+    
+    .map-container {
+        height: 200px;
+    }
+    
+    footer .col-lg-4, 
+    footer .col-lg-2, 
+    footer .col-lg-3 {
+        margin-bottom: 2rem;
+    }
+    
+    #contactForm .card-body {
+        padding: 1.25rem;
+    }
+    
+    #contactForm textarea.form-control {
+        min-height: 100px;
+        max-height: 120px;
+    }
+}
+
+/* Fix text alignment and spacing issues */
+.card-body p {
+    text-align: justify;
+    hyphens: auto;
+}
+
+/* Improve list item spacing in Why Choose section */
+#about .list-unstyled {
+    padding-left: 0;
+}
+
+#about .list-unstyled li {
+    display: flex;
+    align-items: flex-start;
+}
+
+/* Fix the business hours formatting */
+.contact-card .ms-3 h5 + p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Ensure consistent spacing between sections */
+section + section {
+    margin-top: 0;
+}
+
+/* Remove extra margins on small screens */
+@media (max-width: 768px) {
+    .mb-4 {
+        margin-bottom: 1rem !important;
+    }
+    
+    .mt-4 {
+        margin-top: 1rem !important;
+    }
+}
+
+/* Add this to prevent any floating issues */
+.container-fluid, .container {
+    overflow: visible !important;
+}
+
+/* Specific fix for the contact form overlapping */
+#contact .container {
+    padding-bottom: 2rem;
+}

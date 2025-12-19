@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudDev Inc. | Bootstrap & Heroku Experts</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Responsive Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-cloud-fill me-2"></i>CloudDev Inc.
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+                            Resources
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-file-text me-2"></i>Documentation</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-book me-2"></i>Tutorials</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-headset me-2"></i>Support</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-light ms-lg-2 mt-2 mt-lg-0" href="#contact">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-3">Build & Deploy Apps in the Cloud</h1>
+                    <p class="lead mb-4">Learn how to create responsive web applications with Bootstrap and deploy them to Heroku for cloud hosting.</p>
+                    <a href="#contact" class="btn btn-light btn-lg me-2 mb-2">Contact Us</a>
+                    <a href="#services" class="btn btn-outline-light btn-lg mb-2">Our Services</a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600" alt="Cloud Computing" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-5" id="services">
+        <div class="container">
+            <h2 class="section-title text-center">Our Cloud Services</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card contact-card h-100 border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="bi bi-bootstrap-fill"></i>
+                            </div>
+                            <h4 class="card-title">Bootstrap Development</h4>
+                            <p class="card-text">Create responsive, mobile-first websites using the world's most popular front-end component library.</p>
+                            <ul class="list-unstyled text-start mt-3">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Responsive Design</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Pre-built Components</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Custom Themes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card contact-card h-100 border-0 bg-light-purple">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="bi bi-cloud-arrow-up-fill"></i>
+                            </div>
+                            <h4 class="card-title">Heroku Deployment</h4>
+                            <p class="card-text">Build, run, and operate applications entirely in the cloud with Heroku's platform as a service.</p>
+                            <ul class="list-unstyled text-start mt-3">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Simple Deployment</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Auto Scaling</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Multiple Add-ons</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card contact-card h-100 border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon">
+                                <i class="bi bi-phone-fill"></i>
+                            </div>
+                            <h4 class="card-title">Responsive Design</h4>
+                            <p class="card-text">Ensure your application looks great on all devices from mobile phones to desktop computers.</p>
+                            <ul class="list-unstyled text-start mt-3">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Mobile-First Approach</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Flexbox Grid System</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Cross-Browser Compatibility</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-5 bg-light" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title">About CloudDev Inc.</h2>
+                    <p class="lead mb-4">We specialize in building responsive web applications and deploying them to cloud platforms like Heroku.</p>
+                    <p class="mb-4">Our team of experienced developers helps businesses transition to the cloud, ensuring their applications are scalable, reliable, and user-friendly across all devices.</p>
+                    <p class="mb-4">With expertise in modern web technologies and cloud infrastructure, we provide end-to-end solutions from design to deployment and maintenance.</p>
+                    <a href="#contact" class="btn btn-primary btn-lg">Work With Us</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card contact-card border-0 h-100">
+                        <div class="card-body p-4">
+                            <h4 class="card-title mb-4">Why Choose Bootstrap & Heroku?</h4>
+                            <ul class="list-unstyled">
+                                <li class="mb-3 d-flex align-items-start">
+                                    <i class="bi bi-check-circle-fill text-success me-3 mt-1"></i>
+                                    <div>
+                                        <strong>Rapid Development:</strong> Bootstrap's pre-styled components accelerate frontend development.
+                                    </div>
+                                </li>
+                                <li class="mb-3 d-flex align-items-start">
+                                    <i class="bi bi-check-circle-fill text-success me-3 mt-1"></i>
+                                    <div>
+                                        <strong>Responsive by Design:</strong> Built-in responsive utilities ensure your app works on any device.
+                                    </div>
+                                </li>
+                                <li class="mb-3 d-flex align-items-start">
+                                    <i class="bi bi-check-circle-fill text-success me-3 mt-1"></i>
+                                    <div>
+                                        <strong>Easy Deployment:</strong> Heroku simplifies the deployment process with git-based workflows.
+                                    </div>
+                                </li>
+                                <li class="mb-3 d-flex align-items-start">
+                                    <i class="bi bi-check-circle-fill text-success me-3 mt-1"></i>
+                                    <div>
+                                        <strong>Scalability:</strong> Heroku automatically scales your application based on demand.
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start">
+                                    <i class="bi bi-check-circle-fill text-success me-3 mt-1"></i>
+                                    <div>
+                                        <strong>Cost-Effective:</strong> Pay only for what you use with Heroku's flexible pricing plans.
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info & Map Section -->
+    <section class="py-5" id="contact">
+        <div class="container">
+            <h2 class="section-title text-center">Contact Us & Location</h2>
+            <div class="row g-4">
+                <!-- Contact Information -->
+                <div class="col-lg-4">
+                    <div class="card contact-card h-100 border-0">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-4">Get In Touch</h3>
+                            
+                            <div class="d-flex mb-4">
+                                <div class="contact-icon bg-primary text-white">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h5>Our Address</h5>
+                                    <p class="mb-0">123 Cloud Street, Suite 500<br>San Francisco, CA 94107</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex mb-4">
+                                <div class="contact-icon bg-success text-white">
+                                    <i class="bi bi-telephone-fill"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h5>Phone Number</h5>
+                                    <p class="mb-0">+1 (555) 123-4567<br>Mon-Fri, 9am-6pm PST</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex mb-4">
+                                <div class="contact-icon bg-warning text-white">
+                                    <i class="bi bi-envelope-fill"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h5>Email Address</h5>
+                                    <p class="mb-0">info@clouddevinc.com<br>support@clouddevinc.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex">
+                                <div class="contact-icon bg-info text-white">
+                                    <i class="bi bi-clock-fill"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <h5>Business Hours</h5>
+                                    <p class="mb-0">Monday - Friday: 9am to 6pm<br>Saturday: 10am to 4pm<br>Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map and Form -->
+                <div class="col-lg-8">
+                    <!-- Map -->
+                    <div class="map-container">
+                        <!-- Embedded Google Map -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.681434336382!2d-122.419416184682!3d37.77492977975909!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808c9f41d3c9%3A0x837c4fdde4a3b6fb!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1648681513594!5m2!1sen!2sus" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="card contact-card border-0 mt-4">
+                        <div class="card-body p-4">
+                            <h4 class="card-title mb-4">Send us a Message</h4>
+                            <form id="contactForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First Name</label>
+                                        <input type="text" class="form-control" id="firstName" placeholder="John" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last Name</label>
+                                        <input type="text" class="form-control" id="lastName" placeholder="Doe" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" placeholder="john@example.com" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone" placeholder="(555) 123-4567">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Message</label>
+                                        <textarea class="form-control" id="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="newsletter">
+                                            <label class="form-check-label" for="newsletter">
+                                                Subscribe to our newsletter
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg px-4">Send Message</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h4 class="text-white mb-4">
+                        <i class="bi bi-cloud-fill me-2"></i>CloudDev Inc.
+                    </h4>
+                    <p class="mb-4">Building the future of web applications with Bootstrap and cloud technologies.</p>
+                    <div class="d-flex mt-4">
+                        <a href="#" class="text-white me-3 social-icon"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="text-white me-3 social-icon"><i class="bi bi-twitter fs-5"></i></a>
+                        <a href="#" class="text-white me-3 social-icon"><i class="bi bi-linkedin fs-5"></i></a>
+                        <a href="#" class="text-white social-icon"><i class="bi bi-github fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-decoration-none text-white-50">Home</a></li>
+                        <li class="mb-2"><a href="#about" class="text-decoration-none text-white-50">About</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none text-white-50">Services</a></li>
+                        <li><a href="#contact" class="text-decoration-none text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-white mb-4">Our Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white-50">Bootstrap Development</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white-50">Heroku Deployment</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white-50">Responsive Design</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Cloud Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <h5 class="text-white mb-4">Subscribe</h5>
+                    <p class="text-white-50 mb-3">Stay updated with our latest tutorials and cloud tips.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" id="newsletterEmail" placeholder="Your email">
+                        <button class="btn btn-primary" type="button" id="subscribeBtn">Subscribe</button>
+                    </div>
+                    <div id="subscriptionMessage" class="small"></div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; <span id="currentYear"></span> CloudDev Inc. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">Made with <i class="bi bi-heart-fill text-danger"></i> using Bootstrap 5</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
